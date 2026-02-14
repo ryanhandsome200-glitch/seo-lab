@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEO Booster — Generative Engine Optimization (GEO) Platform</title>
+    <style>
+      body{margin:0;background:#0f172a;color:#f1f5f9;font-family:system-ui,sans-serif;min-height:100vh}
+      #root{min-height:100vh}
+      #load-msg{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);color:#94a3b8}
+    </style>
+  </head>
+  <body>
+    <script>
+      if (location.protocol === 'file:') {
+        document.write('<div style="padding:2rem;max-width:420px;margin:4rem auto;font-family:system-ui;line-height:1.7;color:#94a3b8">' +
+          '<h2 style="color:#f1f5f9;margin-bottom:1rem">Can\'t open this file directly</h2>' +
+          '<p>This index.html needs a server. Use one of these:</p>' +
+          '<ol style="margin:1rem 0;padding-left:1.5rem">' +
+          '<li><strong>Standalone (no server):</strong> Run <code style="background:#1e293b;padding:0.2rem 0.5rem;border-radius:4px">npm run build:standalone</code> then open <code>dist-standalone/index.html</code></li>' +
+          '<li><strong>Dev server:</strong> Run <code style="background:#1e293b;padding:0.2rem 0.5rem;border-radius:4px">npm run dev</code> then open <a href="http://localhost:5173" style="color:#6366f1">http://localhost:5173</a></li>' +
+          '<li><strong>Quick start:</strong> Double-click <code>RUN-STANDALONE.bat</code></li>' +
+          '</ol></div>');
+      } else {
+        document.write('<div id="root"><span id="load-msg">Loading...</span></div>');
+      }
+    </script>
+    <script type="module" src="src/main.jsx"></script>
+  </body>
+</html>

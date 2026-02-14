@@ -1,0 +1,2 @@
+# Ignore standalone build output (Vercel uses dist/)
+dist-standalone/
